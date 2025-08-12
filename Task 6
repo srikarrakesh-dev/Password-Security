@@ -1,0 +1,90 @@
+Task: Create a Strong Password and Evaluate Its Strength
+
+Tools Used
+
+[PasswordMeter](https://www.passwordmeter.com/)
+[NordPass Password Strength Checker](https://nordpass.com/password-strength-checker/)
+[Bitwarden Password Strength Tester](https://bitwarden.com/password-strength/)
+
+
+
+Created Passwords & Evaluations
+
+| **Password**                | **Tool Used** | **Strength (%)** | **Feedback / Notes**                                                     |
+| --------------------------- | ------------- | ---------------- | ------------------------------------------------------------------------ |
+| `password123`               | PasswordMeter | 20%              | Weak: Common password, predictable pattern, lacks symbols                |
+| `Pa$$w0rd!`                 | PasswordMeter | 50%              | Moderate: Better complexity but still based on a common word             |
+| `Tr0ub4dor&3`               | NordPass      | Strong           | Strong: Mixed characters and length, but resembles real words            |
+| `sTr0nGp@$$W0rD_987!`       | Bitwarden     | Very Strong      | Strong: Random, long, and includes all character types                   |
+| `L#2v9@bR3!xTz`             | PasswordMeter | 100%             | Very Strong: Highly random, complex, and long                            |
+| `CorrectHorseBatteryStaple` | NordPass      | Strong           | Passphrase: Strong due to length, but lacks special characters or digits |
+
+
+
+Tips & Best Practices Learned
+
+* Use **minimum 12–16 characters**.
+* Mix of **uppercase, lowercase, numbers, and special symbols**.
+* Avoid using **real words**, personal information, or common phrases.
+* Use **random character combinations** or **strong passphrases**.
+* Avoid reusing passwords across different accounts.
+* Use a **password manager** to generate and store strong passwords.
+
+
+Research: Common Password Attacks
+
+1. Brute Force Attack
+
+What it is: Tries every possible combination until the correct password is found.
+Defense: Long and complex passwords; rate-limiting login attempts.
+
+2. Dictionary Attack
+
+What it is: Tries words from a predefined list of common passwords.
+Defense: Avoid real words; use random characters and passphrases.
+
+
+
+
+
+
+
+
+
+
+
+
+Interview Questions and Answers
+
+What makes a password strong?
+A strong password is long (12+ characters), random, includes uppercase and lowercase letters, numbers, and symbols, and avoids dictionary words or personal info.
+
+What are common password attacks?
+Brute force attacks, dictionary attacks, credential stuffing, phishing, and keylogging.
+
+Why is password length important?
+Longer passwords are exponentially harder to crack using brute force methods.
+
+What is a dictionary attack?
+A technique where attackers use a list of known or common passwords to guess the target password.
+
+What is multi-factor authentication (MFA)?
+MFA requires two or more verification methods (password + phone OTP or fingerprint), adding an extra layer of security.
+
+How do password managers help?
+They generate, store, and autofill complex passwords, allowing users to maintain unique passwords without needing to remember them.
+
+What are passphrases?
+A sequence of random or meaningful words (e.g., BlueMonkeySky!Tree) that are easier to remember and can be very secure if long and random.
+
+What are common mistakes in password creation?
+
+Using short passwords
+
+Using personal info (birthdays, names)
+
+Reusing passwords
+
+Using common words or sequences (123456, qwerty)
+
+Avoiding special characters
